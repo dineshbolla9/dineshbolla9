@@ -31,6 +31,7 @@ Before my MSc I spent ten months as a **Business Analyst at ServiceNow**, runnin
 Incident analytics a service-desk manager can trust. Turns a real ServiceNow audit log (**141,712 events → 24,918 incidents**) into reconciled SLA, backlog and resolution KPIs.
 - Incremental, fingerprinted ingestion · Pandera contracts with a quarantine table · DuckDB + dbt star schema
 - Every KPI reconciled against an independent pandas implementation · **34 pytest + 29 dbt tests**
+- Web product in development on the [`commercial` branch](https://github.com/dineshbolla9/it-service-intelligence-platform/tree/commercial)
 - Finding: SLA met **78.4%** when routed right first time vs **45.6%** when reassigned
 
 `Python` `DuckDB` `dbt` `SQL` `Pandera` `Streamlit` `Power BI` `FastAPI` `Docker`
@@ -38,14 +39,17 @@ Incident analytics a service-desk manager can trust. Turns a real ServiceNow aud
 ### [✅ Automated Data Quality Platform](https://github.com/dineshbolla9/automated-data-quality-platform)
 Every failed check traced to the exact source row. Profiles a dataset, validates it against a YAML ruleset, scores it and writes an Excel exception report a business user can work through.
 - **100% precision and recall** on 18 injected defect types · validates **1M rows in 3.0 s**
-- Run fingerprints + SQLite history catch regressions · exit code 2 blocks a failing CI pipeline · **61 tests**
+- Run fingerprints + history catch regressions · exit code 2 blocks a failing CI pipeline
+- Multi-tenant web app (Next.js + FastAPI + PostgreSQL), run locally with Docker · **74 tests + 28 shared-package tests**
 
-`Python` `pandas` `Pandera` `Pydantic` `Polars` `FastAPI` `Streamlit` `SQLite` `Docker`
+`Python` `pandas` `Pandera` `Pydantic` `Polars` `FastAPI` `Next.js` `PostgreSQL` `SQLite` `Docker`
+
+![A data quality check in the web app](https://raw.githubusercontent.com/dineshbolla9/automated-data-quality-platform/main/docs/screenshots/web_checks.png)
 
 ### [🎫 AI-Powered Ticket Classification](https://github.com/dineshbolla9/ai-powered-ticket-classification)
 Suggests a queue and priority for support tickets, with a confidence score and a human-review decision for every prediction.
 - Leakage-safe splitting (near-duplicates grouped) · TF-IDF baselines vs fine-tuned MiniLM · calibration and coverage-vs-accuracy analysis
-- Confidence thresholds route uncertain, high-priority and security tickets to a person · MLflow tracking · **55 tests + Playwright E2E**
+- Confidence thresholds route uncertain, high-priority and security tickets to a person · MLflow tracking · **57 tests incl. Playwright end-to-end**
 
 `Python` `scikit-learn` `PyTorch` `Sentence-Transformers` `MLflow` `FastAPI` `Next.js` `PostgreSQL` `Docker`
 
@@ -74,7 +78,6 @@ Suggests a queue and priority for support tickets, with a confidence score and a
 ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
 
 **Databases, DevOps & testing**<br>
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
@@ -91,6 +94,20 @@ Suggests a queue and priority for support tickets, with a confidence score and a
 - **Trace it to the row.** Lineage, fingerprints and quarantine tables instead of silent drops.
 - **Say what doesn't work yet.** Each README lists readiness and known limitations.
 - **One command to run.** Every project starts with `docker compose up`.
+
+## 🌱 Currently developing
+- Schema drift and dataset comparison for the data quality platform
+- Scheduled ingestion and reports for the service-desk analytics
+- Cloud deployment: nothing is publicly hosted yet, and that is the next thing I want to learn properly
+
+## 🤝 Collaborate
+Contributions are welcome on all three projects. Each has a contributing guide, a roadmap, good first issues and Discussions:
+
+| Project | Start here | Ask or suggest |
+|---|---|---|
+| IT Service Intelligence | [Contributing](https://github.com/dineshbolla9/it-service-intelligence-platform/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/it-service-intelligence-platform/contribute) | [Discussions](https://github.com/dineshbolla9/it-service-intelligence-platform/discussions) |
+| Data Quality | [Contributing](https://github.com/dineshbolla9/automated-data-quality-platform/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/automated-data-quality-platform/contribute) | [Discussions](https://github.com/dineshbolla9/automated-data-quality-platform/discussions) |
+| Ticket Classification | [Contributing](https://github.com/dineshbolla9/ai-powered-ticket-classification/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/ai-powered-ticket-classification/contribute) | [Discussions](https://github.com/dineshbolla9/ai-powered-ticket-classification/discussions) |
 
 ## 📫 Let's talk
 

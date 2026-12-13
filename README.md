@@ -28,6 +28,10 @@ Before my MSc I spent ten months as a **Business Analyst at ServiceNow**, runnin
 ## Featured projects
 
 ### [IT Service Intelligence Platform](https://github.com/dineshbolla9/it-service-intelligence-platform)
+[![CI](https://img.shields.io/github/actions/workflow/status/dineshbolla9/it-service-intelligence-platform/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/dineshbolla9/it-service-intelligence-platform/actions/workflows/ci.yml)
+[![Last commit](https://img.shields.io/github/last-commit/dineshbolla9/it-service-intelligence-platform?style=flat-square)](https://github.com/dineshbolla9/it-service-intelligence-platform/commits/main)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/dineshbolla9/it-service-intelligence-platform/blob/main/LICENSE)
+
 Incident analytics a service-desk manager can trust. Turns a real ServiceNow audit log (**141,712 events → 24,918 incidents**) into reconciled SLA, backlog and resolution KPIs.
 - Incremental, fingerprinted ingestion · Pandera contracts with a quarantine table · DuckDB + dbt star schema
 - Every KPI reconciled against an independent pandas implementation · **36 pytest + 29 dbt tests**
@@ -37,6 +41,10 @@ Incident analytics a service-desk manager can trust. Turns a real ServiceNow aud
 `Python` `DuckDB` `dbt` `SQL` `Pandera` `Streamlit` `Power BI` `FastAPI` `Docker`
 
 ### [Automated Data Quality Platform](https://github.com/dineshbolla9/automated-data-quality-platform)
+[![CI](https://img.shields.io/github/actions/workflow/status/dineshbolla9/automated-data-quality-platform/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/dineshbolla9/automated-data-quality-platform/actions/workflows/ci.yml)
+[![Last commit](https://img.shields.io/github/last-commit/dineshbolla9/automated-data-quality-platform?style=flat-square)](https://github.com/dineshbolla9/automated-data-quality-platform/commits/main)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/dineshbolla9/automated-data-quality-platform/blob/main/LICENSE)
+
 Every failed check traced to the exact source row. Profiles a dataset, validates it against a YAML ruleset, scores it and writes an Excel exception report a business user can work through.
 - **100% precision and recall** on 18 injected defect types · validates **1M rows in 3.0 s**
 - Run fingerprints + history catch regressions · exit code 2 blocks a failing CI pipeline
@@ -47,6 +55,10 @@ Every failed check traced to the exact source row. Profiles a dataset, validates
 ![A data quality check in the web app](https://raw.githubusercontent.com/dineshbolla9/automated-data-quality-platform/main/docs/screenshots/web_checks.png)
 
 ### [AI-Powered Ticket Classification](https://github.com/dineshbolla9/ai-powered-ticket-classification)
+[![CI](https://img.shields.io/github/actions/workflow/status/dineshbolla9/ai-powered-ticket-classification/ci.yml?branch=main&style=flat-square&label=CI&logo=githubactions&logoColor=white)](https://github.com/dineshbolla9/ai-powered-ticket-classification/actions/workflows/ci.yml)
+[![Last commit](https://img.shields.io/github/last-commit/dineshbolla9/ai-powered-ticket-classification?style=flat-square)](https://github.com/dineshbolla9/ai-powered-ticket-classification/commits/main)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue?style=flat-square)](https://github.com/dineshbolla9/ai-powered-ticket-classification/blob/main/LICENSE)
+
 Suggests a queue and priority for support tickets, with a confidence score and a human-review decision for every prediction.
 - Leakage-safe splitting (near-duplicates grouped) · TF-IDF baselines vs fine-tuned MiniLM · calibration and coverage-vs-accuracy analysis
 - Confidence thresholds route uncertain, high-priority and security tickets to a person · MLflow tracking · **60 tests incl. Playwright end-to-end**
@@ -101,7 +113,7 @@ Suggests a queue and priority for support tickets, with a confidence score and a
 - Cloud deployment: nothing is publicly hosted yet, and that is the next thing I want to learn properly
 
 ## Collaborate
-Contributions are welcome on all three projects. Each has a contributing guide, a roadmap, good first issues and Discussions:
+Contributions are welcome on all three projects. Each has a contributing guide, a roadmap and Discussions:
 
 | Project | Start here | Ask or suggest |
 |---|---|---|

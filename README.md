@@ -1,7 +1,7 @@
-<h1 align="center">Hi, I'm Dinesh Kumar Bolla 👋</h1>
+<h1 align="center">Dinesh Kumar Bolla</h1>
 
 <p align="center">
-  <b>Full-Stack Data & AI Engineer</b> · MSc Data Science @ University of Surrey · Guildford, UK
+  <b>MSc Data Science student · Data & ML engineering · Building tested, data-driven applications</b><br>University of Surrey · Guildford, UK
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  🟢 <b>Open to a 12-month industrial placement from June 2027 (UK)</b>
+  <b>Open to a 12-month industrial placement from June 2027 (UK)</b>
 </p>
 
 ---
@@ -21,13 +21,13 @@ I build **data products end to end**: validated ingestion, tested pipelines, mac
 
 Before my MSc I spent ten months as a **Business Analyst at ServiceNow**, running UAT on 5+ platform releases (zero critical defects) and owning the KPI reports senior leadership read every week. That job showed me where data products go wrong — numbers that don't reconcile, checks that say *"37 rows failed"* without saying which, and models nobody can question. Each project below takes on one of those problems, with tests that prove the answer and docs that say what doesn't work yet.
 
-- 🎓 MSc Data Science with Professional Postgraduate Year, University of Surrey (2026–2028)
-- 📄 Co-author of 2 published papers on AI for satellite-image analysis (2024)
-- 💼 Previously: Business Analyst, ServiceNow
+- MSc Data Science with Professional Practice, University of Surrey (2026–2028)
+- Co-author of 2 published papers on AI for satellite-image analysis (2024)
+- Previously: Business Analyst, ServiceNow
 
-## 🚀 Featured projects
+## Featured projects
 
-### [📊 IT Service Intelligence Platform](https://github.com/dineshbolla9/it-service-intelligence-platform)
+### [IT Service Intelligence Platform](https://github.com/dineshbolla9/it-service-intelligence-platform)
 Incident analytics a service-desk manager can trust. Turns a real ServiceNow audit log (**141,712 events → 24,918 incidents**) into reconciled SLA, backlog and resolution KPIs.
 - Incremental, fingerprinted ingestion · Pandera contracts with a quarantine table · DuckDB + dbt star schema
 - Every KPI reconciled against an independent pandas implementation · **34 pytest + 29 dbt tests**
@@ -36,24 +36,24 @@ Incident analytics a service-desk manager can trust. Turns a real ServiceNow aud
 
 `Python` `DuckDB` `dbt` `SQL` `Pandera` `Streamlit` `Power BI` `FastAPI` `Docker`
 
-### [✅ Automated Data Quality Platform](https://github.com/dineshbolla9/automated-data-quality-platform)
+### [Automated Data Quality Platform](https://github.com/dineshbolla9/automated-data-quality-platform)
 Every failed check traced to the exact source row. Profiles a dataset, validates it against a YAML ruleset, scores it and writes an Excel exception report a business user can work through.
 - **100% precision and recall** on 18 injected defect types · validates **1M rows in 3.0 s**
 - Run fingerprints + history catch regressions · exit code 2 blocks a failing CI pipeline
-- Multi-tenant web app (Next.js + FastAPI + PostgreSQL), run locally with Docker · **74 tests + 28 shared-package tests**
+- Multi-tenant web app (Next.js + FastAPI + PostgreSQL), run locally with Docker · **86 tests + 28 shared-package tests**
 
 `Python` `pandas` `Pandera` `Pydantic` `Polars` `FastAPI` `Next.js` `PostgreSQL` `SQLite` `Docker`
 
 ![A data quality check in the web app](https://raw.githubusercontent.com/dineshbolla9/automated-data-quality-platform/main/docs/screenshots/web_checks.png)
 
-### [🎫 AI-Powered Ticket Classification](https://github.com/dineshbolla9/ai-powered-ticket-classification)
+### [AI-Powered Ticket Classification](https://github.com/dineshbolla9/ai-powered-ticket-classification)
 Suggests a queue and priority for support tickets, with a confidence score and a human-review decision for every prediction.
 - Leakage-safe splitting (near-duplicates grouped) · TF-IDF baselines vs fine-tuned MiniLM · calibration and coverage-vs-accuracy analysis
-- Confidence thresholds route uncertain, high-priority and security tickets to a person · MLflow tracking · **57 tests incl. Playwright end-to-end**
+- Confidence thresholds route uncertain, high-priority and security tickets to a person · MLflow tracking · **60 tests incl. Playwright end-to-end**
 
 `Python` `scikit-learn` `PyTorch` `Sentence-Transformers` `MLflow` `FastAPI` `Next.js` `PostgreSQL` `Docker`
 
-## 🛠️ Tech stack
+## Tech stack
 
 **Languages & data**<br>
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
@@ -88,19 +88,19 @@ Suggests a queue and priority for support tickets, with a confidence score and a
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
 ![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=white)
 
-## 🧭 How I work
+## How I work
 
 - **Prove it with tests.** Every KPI, rule and model ships with tests and CI (lint, tests, dependency audits).
 - **Trace it to the row.** Lineage, fingerprints and quarantine tables instead of silent drops.
 - **Say what doesn't work yet.** Each README lists readiness and known limitations.
 - **One command to run.** Every project starts with `docker compose up`.
 
-## 🌱 Currently developing
+## Currently developing
 - Schema drift and dataset comparison for the data quality platform
 - Scheduled ingestion and reports for the service-desk analytics
 - Cloud deployment: nothing is publicly hosted yet, and that is the next thing I want to learn properly
 
-## 🤝 Collaborate
+## Collaborate
 Contributions are welcome on all three projects. Each has a contributing guide, a roadmap, good first issues and Discussions:
 
 | Project | Start here | Ask or suggest |
@@ -109,7 +109,7 @@ Contributions are welcome on all three projects. Each has a contributing guide, 
 | Data Quality | [Contributing](https://github.com/dineshbolla9/automated-data-quality-platform/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/automated-data-quality-platform/contribute) | [Discussions](https://github.com/dineshbolla9/automated-data-quality-platform/discussions) |
 | Ticket Classification | [Contributing](https://github.com/dineshbolla9/ai-powered-ticket-classification/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/ai-powered-ticket-classification/contribute) | [Discussions](https://github.com/dineshbolla9/ai-powered-ticket-classification/discussions) |
 
-## 📫 Let's talk
+## Let's talk
 
 I'm looking for a **12-month data / ML / analytics engineering placement starting June 2027** in the UK.
 Reach me on [LinkedIn](https://www.linkedin.com/in/bolla-dinesh-kumar-801982225/), by [email](mailto:dineshbolla9@gmail.com), or see more at **[dineshbolla9.github.io](https://dineshbolla9.github.io)**.

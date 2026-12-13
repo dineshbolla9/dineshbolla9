@@ -30,7 +30,7 @@ Before my MSc I spent ten months as a **Business Analyst at ServiceNow**, runnin
 ### [IT Service Intelligence Platform](https://github.com/dineshbolla9/it-service-intelligence-platform)
 Incident analytics a service-desk manager can trust. Turns a real ServiceNow audit log (**141,712 events → 24,918 incidents**) into reconciled SLA, backlog and resolution KPIs.
 - Incremental, fingerprinted ingestion · Pandera contracts with a quarantine table · DuckDB + dbt star schema
-- Every KPI reconciled against an independent pandas implementation · **34 pytest + 29 dbt tests**
+- Every KPI reconciled against an independent pandas implementation · **36 pytest + 29 dbt tests**
 - Web product in development on the [`commercial` branch](https://github.com/dineshbolla9/it-service-intelligence-platform/tree/commercial)
 - Finding: SLA met **78.4%** when routed right first time vs **45.6%** when reassigned
 

@@ -1,119 +1,80 @@
 <h1 align="center">Dinesh Kumar Bolla</h1>
 
 <p align="center">
-  <b>MSc Data Science student · Data & ML engineering · Building tested, data-driven applications</b><br>University of Surrey · Guildford, UK
+  <strong>Building practical data and AI tools — with evidence, tests, and clear documentation.</strong><br>
+  MSc Data Science with Professional Practice · University of Surrey
 </p>
 
 <p align="center">
-  <a href="https://dineshbolla9.github.io"><img src="https://img.shields.io/badge/Portfolio-dineshbolla9.github.io-2563eb?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portfolio"></a>
-  <a href="https://www.linkedin.com/in/bolla-dinesh-kumar-801982225/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
-  <a href="https://dineshbolla9.github.io/cv.pdf"><img src="https://img.shields.io/badge/CV-Download-111827?style=for-the-badge&logo=readthedocs&logoColor=white" alt="CV"></a>
-  <a href="mailto:dineshbolla9@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="https://dineshbolla9.github.io">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/bolla-dinesh-kumar-801982225/">LinkedIn</a> ·
+  <a href="mailto:dineshbolla9@gmail.com">Email</a>
 </p>
 
 <p align="center">
-  <b>Open to a 12-month industrial placement from June 2027 (UK)</b>
-</p>
-
-<p align="center">
-  <b>Try the work in your browser:</b> <a href="https://dineshbolla9.github.io/demos/#data-quality">data-quality playground</a> · <a href="https://dineshbolla9.github.io/demos/#ticket-classifier">ticket classifier</a> · <a href="https://dineshbolla9.github.io/demos/#incident-analytics">incident analytics</a><br><sub>Run on clearly labelled demonstration data; the full Python products run locally or in Docker.</sub>
+  <a href="https://github.com/dineshbolla9/automated-data-quality-platform">Automated Data Quality</a> ·
+  <a href="https://github.com/dineshbolla9/it-service-intelligence-platform">IT Service Intelligence</a> ·
+  <a href="https://github.com/dineshbolla9/ai-powered-ticket-classification">AI Ticket Classification</a>
 </p>
 
 ---
 
-I build **data products end to end**: validated ingestion, tested pipelines, machine-learning models that know when to ask a person, and the APIs and web apps around them.
+I build end-to-end data products: reliable ingestion, data validation, analytics pipelines, machine-learning experiments, APIs, and interfaces that help people make better decisions.
 
-Before my MSc I spent ten months as a **Business Analyst at ServiceNow**, running UAT on 5+ platform releases (zero critical defects) and owning the KPI reports senior leadership read every week. That job showed me where data products go wrong — numbers that don't reconcile, checks that say *"37 rows failed"* without saying which, and models nobody can question. Each project below takes on one of those problems, with tests that prove the answer and docs that say what doesn't work yet.
+My focus is practical engineering: reproducible results, meaningful tests, transparent limitations, and documentation that helps another developer get started.
 
-- MSc Data Science with Professional Practice, University of Surrey (2026–2028)
-- Co-author of 2 published papers on AI for satellite-image analysis (2024)
-- Previously: Business Analyst, ServiceNow
-
-## Featured projects
-
-### [IT Service Intelligence Platform](https://github.com/dineshbolla9/it-service-intelligence-platform)
-Incident analytics a service-desk manager can trust. Turns a real ServiceNow audit log (**141,712 events → 24,918 incidents**) into reconciled SLA, backlog and resolution KPIs.
-- Incremental, fingerprinted ingestion · Pandera contracts with a quarantine table · DuckDB + dbt star schema
-- Every KPI reconciled against an independent pandas implementation · **36 pytest + 29 dbt tests**
-- Web product in development on the [`commercial` branch](https://github.com/dineshbolla9/it-service-intelligence-platform/tree/commercial)
-- Finding: SLA met **78.4%** when routed right first time vs **45.6%** when reassigned
-
-`Python` `DuckDB` `dbt` `SQL` `Pandera` `Streamlit` `Power BI` `FastAPI` `Docker`
+## Featured open-source work
 
 ### [Automated Data Quality Platform](https://github.com/dineshbolla9/automated-data-quality-platform)
-Every failed check traced to the exact source row. Profiles a dataset, validates it against a YAML ruleset, scores it and writes an Excel exception report a business user can work through.
-- **100% precision and recall** on 18 injected defect types · validates **1M rows in 3.0 s**
-- Run fingerprints + history catch regressions · exit code 2 blocks a failing CI pipeline
-- Multi-tenant web app (Next.js + FastAPI + PostgreSQL), run locally with Docker · **86 tests + 28 shared-package tests**
 
-`Python` `pandas` `Pandera` `Pydantic` `Polars` `FastAPI` `Next.js` `PostgreSQL` `SQLite` `Docker`
+A Python toolkit and locally runnable web application for profiling datasets, validating configurable rules, tracing failures to source rows, generating Excel exception reports, and tracking quality regressions.
 
-![A data quality check in the web app](https://raw.githubusercontent.com/dineshbolla9/automated-data-quality-platform/main/docs/screenshots/web_checks.png)
+- Detected all 18 injected defect types with 100% precision and recall in the repository's synthetic test scenario.
+- Includes CLI, FastAPI, Streamlit, YAML rulesets, quality history, and optional safe remediation.
+- Includes a multi-tenant web application that can be run locally with Docker; it is not presented as a hosted production service.
+- **Start here:** [Quick start](https://github.com/dineshbolla9/automated-data-quality-platform#quick-start) · [Contributing](https://github.com/dineshbolla9/automated-data-quality-platform/blob/main/CONTRIBUTING.md)
+
+### [IT Service Intelligence Platform](https://github.com/dineshbolla9/it-service-intelligence-platform)
+
+An analytics engineering pipeline that turns a ServiceNow incident event log into validated, reconciled service-desk KPIs and interactive reporting.
+
+- Processes a public dataset containing 141,712 events across 24,918 incidents.
+- Uses Pandera validation, DuckDB, dbt, Streamlit, and Power BI assets.
+- Includes 34 pytest tests and 29 dbt data tests, including independent KPI reconciliation.
+- **Start here:** [Quick start](https://github.com/dineshbolla9/it-service-intelligence-platform#quick-start) · [Contributing](https://github.com/dineshbolla9/it-service-intelligence-platform/blob/main/CONTRIBUTING.md)
 
 ### [AI-Powered Ticket Classification](https://github.com/dineshbolla9/ai-powered-ticket-classification)
-Suggests a queue and priority for support tickets, with a confidence score and a human-review decision for every prediction.
-- Leakage-safe splitting (near-duplicates grouped) · TF-IDF baselines vs fine-tuned MiniLM · calibration and coverage-vs-accuracy analysis
-- Confidence thresholds route uncertain, high-priority and security tickets to a person · MLflow tracking · **60 tests incl. Playwright end-to-end**
 
-`Python` `scikit-learn` `PyTorch` `Sentence-Transformers` `MLflow` `FastAPI` `Next.js` `PostgreSQL` `Docker`
+A machine-learning research and product prototype that suggests ticket queues and priorities, explains predictions, and routes uncertain cases to human review.
 
-## Tech stack
+- Compares classical ML and transformer approaches using leakage-aware evaluation.
+- Reports model performance and limitations openly; current results are not reliable enough for automatic ticket routing.
+- Uses a synthetic dataset with a non-commercial licence. The included pretrained-model results must not be used commercially.
+- **Start here:** [Quick start](https://github.com/dineshbolla9/ai-powered-ticket-classification#quick-start) · [Contributing](https://github.com/dineshbolla9/ai-powered-ticket-classification/blob/main/CONTRIBUTING.md)
 
-**Languages & data**<br>
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![Polars](https://img.shields.io/badge/Polars-CD792C?style=flat-square&logo=polars&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![DuckDB](https://img.shields.io/badge/DuckDB-FFF000?style=flat-square&logo=duckdb&logoColor=black)
-![Apache Parquet](https://img.shields.io/badge/Parquet-50ABF1?style=flat-square&logo=apache&logoColor=white)
+## Technology
 
-**Machine learning & AI**<br>
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Transformers-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
-![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
+**Languages:** Python · SQL · TypeScript
 
-**Backend, frontend & BI**<br>
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Pydantic](https://img.shields.io/badge/Pydantic-E92063?style=flat-square&logo=pydantic&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
+**Data and ML:** pandas · Polars · DuckDB · dbt · Pandera · scikit-learn · PyTorch · MLflow
 
-**Databases, DevOps & testing**<br>
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![pytest](https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white)
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white)
-![ServiceNow](https://img.shields.io/badge/ServiceNow-62D84E?style=flat-square&logo=servicenow&logoColor=white)
+**Application engineering:** FastAPI · Next.js · React · Streamlit · PostgreSQL
 
-## How I work
+**Quality and delivery:** pytest · Playwright · Docker · GitHub Actions · Ruff
 
-- **Prove it with tests.** Every KPI, rule and model ships with tests and CI (lint, tests, dependency audits).
-- **Trace it to the row.** Lineage, fingerprints and quarantine tables instead of silent drops.
-- **Say what doesn't work yet.** Each README lists readiness and known limitations.
-- **One command to run.** Every project starts with `docker compose up`.
+## How I build
 
-## Currently developing
-- Schema drift and dataset comparison for the data quality platform
-- Scheduled ingestion and reports for the service-desk analytics
-- Cloud deployment: nothing is publicly hosted yet, and that is the next thing I want to learn properly
+- **Reproducible:** document the data, setup, assumptions, and commands.
+- **Tested:** validate transformations, business rules, APIs, and user journeys.
+- **Traceable:** preserve source context and make failures explainable.
+- **Honest:** publish limitations and distinguish experiments from production-ready software.
+- **Open to collaboration:** welcome issues, constructive feedback, and meaningful contributions.
 
-## Collaborate
-Contributions are welcome on all three projects. Each has a contributing guide, a roadmap, good first issues and Discussions:
+## Explore and collaborate
 
-| Project | Start here | Ask or suggest |
-|---|---|---|
-| IT Service Intelligence | [Contributing](https://github.com/dineshbolla9/it-service-intelligence-platform/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/it-service-intelligence-platform/contribute) | [Discussions](https://github.com/dineshbolla9/it-service-intelligence-platform/discussions) |
-| Data Quality | [Contributing](https://github.com/dineshbolla9/automated-data-quality-platform/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/automated-data-quality-platform/contribute) | [Discussions](https://github.com/dineshbolla9/automated-data-quality-platform/discussions) |
-| Ticket Classification | [Contributing](https://github.com/dineshbolla9/ai-powered-ticket-classification/blob/main/CONTRIBUTING.md) · [Issues](https://github.com/dineshbolla9/ai-powered-ticket-classification/contribute) | [Discussions](https://github.com/dineshbolla9/ai-powered-ticket-classification/discussions) |
+- **Portfolio and interactive demonstrations:** [dineshbolla9.github.io](https://dineshbolla9.github.io)
+- **GitHub repositories:** [github.com/dineshbolla9](https://github.com/dineshbolla9)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/bolla-dinesh-kumar-801982225/)
+- **Email:** [dineshbolla9@gmail.com](mailto:dineshbolla9@gmail.com)
 
-## Let's talk
-
-I'm looking for a **12-month data / ML / analytics engineering placement starting June 2027** in the UK.
-Reach me on [LinkedIn](https://www.linkedin.com/in/bolla-dinesh-kumar-801982225/), by [email](mailto:dineshbolla9@gmail.com), or see more at **[dineshbolla9.github.io](https://dineshbolla9.github.io)**.
+If you find a project useful, try it, report an issue, suggest an improvement, or contribute. Real usage and thoughtful feedback are how these tools should grow.

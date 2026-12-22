@@ -15,6 +15,10 @@
   <b>Open to a 12-month industrial placement from June 2027 (UK)</b>
 </p>
 
+<p align="center">
+  <b>Try the work in your browser:</b> <a href="https://dineshbolla9.github.io/demos/#data-quality">data-quality playground</a> · <a href="https://dineshbolla9.github.io/demos/#ticket-classifier">ticket classifier</a> · <a href="https://dineshbolla9.github.io/demos/#incident-analytics">incident analytics</a><br><sub>Run on clearly labelled demonstration data; the full Python products run locally or in Docker.</sub>
+</p>
+
 ---
 
 I build **data products end to end**: validated ingestion, tested pipelines, machine-learning models that know when to ask a person, and the APIs and web apps around them.
